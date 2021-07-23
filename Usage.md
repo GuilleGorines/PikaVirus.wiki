@@ -1,0 +1,1 @@
+Once downloaded, follow these steps to use nf-core Pikavirus on your samples:
