@@ -4,18 +4,12 @@ Nf-core Pikavirus, as a part of the nf-core community, requires only `Nextflow 2
 
 To install `Nextflow`, you can follow the following command 
 
-    `conda install -c bioconda nextflow`
+    conda install -c bioconda nextflow
 
 Please, make sure you are installing **`Nextflow 20.10` or superior**!
 
 Next, clone this repo to your local
 
-    `git clone {repository_name}`
+    git clone {repository_name}
 
 With this, nf-core Pikavirus should be ready to go!
-
-
-## Installation through a docker image
-
-
-## Installation through conda
