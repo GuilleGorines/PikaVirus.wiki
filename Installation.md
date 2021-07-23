@@ -6,9 +6,9 @@ To install `Nextflow`, you can follow this command:
 
                              `conda install -c bioconda nextflow`
 
-Please, make sure you are installing `Nextflow 20.10` or superior!
+Please, make sure you are installing **`Nextflow 20.10` or superior**!
 
-Next, please clone this repository to your local:
+Next, clone this repo to your local:
 
                              `git clone {repository_name}`
 
