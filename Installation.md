@@ -8,7 +8,7 @@ To install `Nextflow`, you can follow this
 
 Please, make sure you are installing **`Nextflow 20.10` or superior**!
 
-Next, clone this repo to your 
+Next, clone this repo to your local
 
 `git clone {repository_name}`
 
