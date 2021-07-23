@@ -1,4 +1,6 @@
-# Welcome to the nf-core-pikavirus wiki!
+# Introduction
+
+Welcome to the nf-core Pikavirus wiki!
 
 This simple guide will help you install and run nf-core Pikavirus.
 
